@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegaliA-UY</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="src/css/mode.css">
+    <link rel="stylesheet" href="src/css/responsive.css">
+    <link rel="icon" href="assets/icon.ico " type="image/x-icon">
+</head>
+
+<body>
+    <main class="container">
+        <div class="header-controls">
+            <div class="api-key-section">
+                <input class="clave" type="password" id="apiKeyInput" placeholder="Ingresa tu API Key">
+                <button id="saveApiKey" type="button">Guardar API Key</button>
+            </div>
+
+            <div class="controls">
+                <button id="historyButton" type="button">Historial</button>
+                <label class="theme-switch">
+                    <span class="visually-hidden"></span>
+                    <input type="checkbox" id="themeToggle" title="Cambiar tema">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+        <div id="contextMenu" style="display: none;">
+            <div class="context-menu-item" data-requires-selection="true"
+                onclick="window.navigator.clipboard.writeText(window.getSelection().toString())">Copiar</div>
+            <div class="context-menu-item" data-requires-selection="true"
+                onclick="window.navigator.clipboard.writeText(window.getSelection().toString()); document.execCommand('cut')">
+                Cortar</div>
+            <div class="context-menu-item" onclick="document.execCommand('paste')">Pegar</div>
+            <div class="context-menu-separator"></div>
+            <div class="context-menu-item" onclick="document.execCommand('selectAll')">Seleccionar todo</div>
+            <div class="context-menu-separator"></div>
+            <div class="context-menu-item" data-requires-selection="true"
+                onclick="window.open(`https://www.google.com/search?q=${encodeURIComponent(window.getSelection().toString())}`)">
+                Buscar en Google</div>
+        </div>
+
+        <div class="chat-container">
+            <h1> ⚖️ Consultas Legales
+                <img class="flag" src="img/Uruguay.png" alt="Bandera Uruguay">
+            </h1>
+
+            <div id="quickButtons" class="quick-buttons"></div>
+
+            <div id="historyPanel" class="history-panel"></div>
+
+            <div class="chat-box" id="chatBox">
+                <!-- Mensajes aparecerán aquí -->
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Escribe tu pregunta legal...">
+                <button id="sendButton" type="button">Enviar</button>
+            </div>
+
+            <p class="disclaimer">
+                * Respuestas basadas en fuentes Oficiales de Uruguay.
+            </p>
+
+        </div>
+        <footer>
+            <span>Developed By: Willans Junes</span>
+            <h1>⚖️</h1>
+            <a href="https://www.algoritmos.uy" target="_blank" rel="noopener noreferrer">
+                <p>&copy; 2025 www.algoritmos.uy</p>
+            </a>
+        </footer>
+    </main>
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>

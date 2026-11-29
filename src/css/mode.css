@@ -1,0 +1,103 @@
+/* Estilos para el modo oscuro */
+body.dark {
+  background-color: var(--dark-bg);
+  color: var(--dark-text);
+}
+
+body.dark .container {
+  background-color: var(--dark-container-bg);
+  color: var(--dark-text);
+}
+
+body.dark .chat-container {
+  background: var(--dark-chat-bg);
+  color: var(--dark-text);
+  border: solid 2px var(--dark-border);
+}
+
+body.dark #searchTopics {
+  background-color: var(--dark-primary);
+  color: var(--dark-text);
+}
+
+body.dark #searchTopics:hover {
+  background-color: var(--dark-primary-hover);
+  color: var(--dark-text);
+}
+
+body.dark h1 {
+  color: var(--dark-text);
+  text-align: center;
+}
+
+body.dark .chat-box {
+  background-color: var(--dark-chat-bg);
+  border-color: var(--dark-border);
+}
+
+body.dark .user-message {
+  background-color: var(--dark-user-msg);
+  color: var(--dark-text);
+  border-color: var(--dark-border);
+}
+
+body.dark .bot-message {
+  background-color: var(--dark-bot-msg);
+  color: var(--dark-text);
+  border-color: var(--dark-border);
+}
+
+body.dark input,
+body.dark select,
+body.dark .clave {
+  background-color: var(--dark-input-bg);
+  color: var(--dark-text);
+  border-color: var(--dark-border);
+}
+
+body.dark .input-area {
+  background-color: var(--dark-input-bg);
+}
+
+body.dark #userInput {
+  background-color: var(--dark-input-bg);
+  color: var(--dark-text);
+  border: 2px solid var(--dark-border);
+}
+
+body.dark button,
+body.dark .quick-btn {
+  background-color: var(--dark-primary);
+}
+
+body.dark button:hover,
+body.dark .quick-btn:hover {
+  background-color: var(--dark-primary-hover);
+}
+
+body.dark .history-panel {
+  background-color: var(--dark-chat-bg);
+  border-color: var(--dark-border);
+}
+
+body.dark .history-item {
+  border-bottom-color: var(--dark-border);
+}
+
+body.dark .history-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark footer {
+  background-color: var(--dark-footer-bg);
+  color: var(--dark-text);
+  border: solid 2px var(--dark-border);
+}
+
+body.dark footer a {
+  color: var(--dark-text);
+}
+
+body.dark .disclaimer {
+  color: var(--dark-text);
+}
